@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yoga for Marathon Runners — Marathon Training, Recovery &amp; Mobility | YogaFlow</title>
+  <meta name="description" content="Yoga training for marathon runners. Improve running mobility, speed up post-run recovery, build core strength and stay consistent through your marathon training plan — from first 5K to 26.2 miles." />
+  <meta name="keywords" content="yoga for marathon runners, marathon training, yoga for runners, marathon recovery, running mobility, marathon training plan, half marathon, injury prevention for runners, race day preparation, taper week, post-run stretches, running endurance" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== Age confirmation (18+) ===== -->
+  <div class="age-gate" id="age-gate" role="dialog" aria-modal="true" aria-labelledby="age-title" aria-describedby="age-desc" hidden>
+    <div class="age-box">
+      <button type="button" class="age-close" id="age-close" aria-label="Close">&times;</button>
+      <svg class="age-logo" viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="19" stroke="#5f7d5c" stroke-width="2"/><path d="M20 9c3 4 3 8 0 12-3-4-3-8 0-12Z" fill="#5f7d5c"/><path d="M20 21c-4-1-8 0-10 3 4 2 8 1 10-3Zm0 0c4-1 8 0 10 3-4 2-8 1-10-3Z" fill="#d9a26a"/><path d="M12 29h16" stroke="#5f7d5c" stroke-width="2" stroke-linecap="round"/></svg>
+      <span class="age-badge">18+</span>
+      <h2 id="age-title">Are you 18 or older?</h2>
+      <p id="age-desc">Please confirm your age to continue.</p>
+      <div class="age-actions">
+        <button type="button" class="btn btn-primary" id="age-yes">Yes, I am 18+</button>
+        <button type="button" class="btn btn-outline" id="age-no">No, I am under 18</button>
+      </div>
+      <p class="age-denied" id="age-denied" role="alert" hidden>Sorry, this site is for 18+ only.</p>
+      <p class="age-legal"><a href="privacy-policy.html">Privacy</a> · <a href="disclaimer.html">Disclaimer</a></p>
+    </div>
+  </div>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo" aria-label="YogaFlow home">
+        <svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="19" stroke="#5f7d5c" stroke-width="2"/><path d="M20 9c3 4 3 8 0 12-3-4-3-8 0-12Z" fill="#5f7d5c"/><path d="M20 21c-4-1-8 0-10 3 4 2 8 1 10-3Zm0 0c4-1 8 0 10 3-4 2-8 1-10-3Z" fill="#d9a26a"/><path d="M12 29h16" stroke="#5f7d5c" stroke-width="2" stroke-linecap="round"/></svg>
+        YogaFlow
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <ul class="nav-links">
+        <li><a href="#benefits">Benefits</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#guide">Marathon Guide</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact" class="btn btn-primary" style="padding:10px 22px;color:#fff">Book Free Class</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <span class="eyebrow">Yoga Training for Marathon Runners</span>
+          <h1>Run stronger, recover faster &amp; reach the <em>finish line</em></h1>
+          <p class="lead">Yoga built for marathon training. Unlock tight hips and hamstrings, strengthen your core for better running form, and recover well between long runs — from your first half marathon to the full 26.2.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">Book a Free Runner's Class</a>
+            <a href="#guide" class="btn btn-outline">Read the Marathon Guide</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>26.2</strong><span>Miles to prepare for</span></div>
+            <div><strong>4</strong><span>Runner-focused tracks</span></div>
+            <div><strong>5K → Full</strong><span>Every distance</span></div>
+          </div>
+        </div>
+        <div class="hero-art reveal" aria-hidden="true">
+          <!-- Runner in a low-lunge stretch -->
+          <svg viewBox="0 0 200 200" fill="none">
+            <circle cx="112" cy="40" r="16" fill="#fff"/>
+            <path d="M110 58l-12 46" stroke="#fff" stroke-width="16" stroke-linecap="round"/>
+            <path d="M98 104l36 26 0 34" stroke="#fff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M98 104l-34 30-24 20" stroke="#fff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M106 66l18-34M106 70l-14-38" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
+            <path d="M30 170h140" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+          </svg>
+          <div class="hero-badge b1"><span class="dot"></span>Built for long-distance runners</div>
+          <div class="hero-badge b2"><span class="dot" style="background:#d9a26a"></span>Live &amp; on-demand</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Benefits ===== -->
+    <section class="section section-alt" id="benefits">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Why Runners Need Yoga</span>
+          <h2>The missing piece of your marathon training plan</h2>
+          <p>Mileage builds your engine. Yoga keeps the body that carries it mobile, balanced and resilient through every training block.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v18M5 8c2 2 5 3 7 3s5-1 7-3M6 21l3-7M18 21l-3-7"/><circle cx="12" cy="3" r="1"/></svg></div>
+            <h3>Running Mobility</h3>
+            <p>Open up tight hip flexors, hamstrings, calves and IT bands that build up with high weekly mileage.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 12h12M4 9v6M20 9v6M2 11v2M22 11v2"/></svg></div>
+            <h3>Core Strength &amp; Form</h3>
+            <p>A stable core and strong glutes help you hold good running form when fatigue sets in late in the race.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10Z"/></svg></div>
+            <h3>Marathon Recovery</h3>
+            <p>Gentle restorative sessions support post-run recovery after long runs, speed workouts and race day.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></div>
+            <h3>Breathing &amp; Endurance</h3>
+            <p>Pranayama breathwork trains efficient, relaxed breathing that helps you settle into your marathon pace.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2Z"/></svg></div>
+            <h3>Race-Day Mindset</h3>
+            <p>Meditation and focus drills help you manage pre-race nerves and push through "the wall" at mile 20.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l7 4v5c0 4.5-3 7.7-7 9-4-1.3-7-4.5-7-9V7l7-4Z"/></svg></div>
+            <h3>Balance &amp; Resilience</h3>
+            <p>Single-leg balance work and strength help correct imbalances that are common in distance runners.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Programs ===== -->
+    <section class="section" id="programs">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Runner Programs</span>
+          <h2>Yoga tracks for every phase of marathon training</h2>
+          <p>From base-building to taper week and post-race recovery, choose the program that matches where you are in your training cycle.</p>
+        </div>
+        <div class="grid-4">
+          <article class="card program reveal">
+            <div class="program-top g1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="5" r="2"/><path d="M12 7v7M8 21l4-7 4 7M7 11h10"/></svg></div>
+            <div class="program-body">
+              <span class="tag">New Runners</span>
+              <h3>Runner's Yoga Foundations</h3>
+              <p>Essential yoga for runners: basic poses, breathing and mobility routines for your first 5K, 10K or half marathon.</p>
+              <div class="meta"><span>4 weeks</span><span>3×/week</span></div>
+            </div>
+          </article>
+          <article class="card program reveal">
+            <div class="program-top g2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="17" cy="5" r="2"/><path d="M3 20l6-6 4 2 3-8M9 14l-2-4h5"/></svg></div>
+            <div class="program-body">
+              <span class="tag">Build Phase</span>
+              <h3>Mobility &amp; Strength for Runners</h3>
+              <p>Hip, glute and core-focused flows that complement high mileage and support efficient running form.</p>
+              <div class="meta"><span>Ongoing</span><span>45 min</span></div>
+            </div>
+          </article>
+          <article class="card program reveal">
+            <div class="program-top g3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10Z"/></svg></div>
+            <div class="program-body">
+              <span class="tag">Recovery</span>
+              <h3>Long Run Recovery Yoga</h3>
+              <p>Slow, restorative sessions with post-run stretches to help tired legs recover after long runs and race day.</p>
+              <div class="meta"><span>Ongoing</span><span>30–60 min</span></div>
+            </div>
+          </article>
+          <article class="card program reveal">
+            <div class="program-top g4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 21V4M4 4h12l-2 4 2 4H4"/></svg></div>
+            <div class="program-body">
+              <span class="tag">Taper &amp; Race</span>
+              <h3>Taper Week &amp; Race-Day Prep</h3>
+              <p>Light mobility, breathwork and visualisation to arrive at the start line fresh, loose and focused.</p>
+              <div class="meta"><span>3 weeks</span><span>Pre-race</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Article / Guide ===== -->
+    <section class="section section-alt" id="guide">
+      <div class="container">
+        <article class="guide reveal">
+          <header class="guide-head">
+            <span class="eyebrow">Marathon Guide</span>
+            <h2>Yoga for Marathon Runners: How to Add Yoga to Your Marathon Training Plan</h2>
+            <p class="guide-meta">Approx. 6 min read · Running mobility · Marathon recovery · Race preparation</p>
+          </header>
+
+          <p>Training for a marathon means months of steady mileage, tempo runs, intervals and long runs that stretch past 30 kilometres. That volume builds endurance — but it also leaves many runners with tight hips, stiff hamstrings and nagging aches. A regular yoga practice is one of the simplest ways to balance the repetitive load of running and keep your marathon training on track.</p>
+
+          <h3>Why marathon runners should practice yoga</h3>
+          <p>Running moves the body in one plane, over and over again. Yoga does the opposite: it takes your joints through a full range of motion, strengthens stabilising muscles and teaches you to breathe calmly under effort. For distance runners, that can mean:</p>
+          <ul>
+            <li><strong>Better running mobility</strong> in the hips, hamstrings, calves and ankles;</li>
+            <li><strong>A stronger core and glutes</strong> to support running form over 42.2 km;</li>
+            <li><strong>Improved recovery</strong> between hard sessions and long runs;</li>
+            <li><strong>Mental resilience</strong> for race day, especially in the final miles.</li>
+          </ul>
+
+          <h3>Best yoga poses for runners</h3>
+          <p>These runner-friendly poses target the areas that tighten most during marathon training. Hold each for 5–8 slow breaths:</p>
+          <div class="pose-grid">
+            <div class="pose"><strong>Low Lunge</strong><span>Opens tight hip flexors after long runs.</span></div>
+            <div class="pose"><strong>Downward Dog</strong><span>Lengthens calves, hamstrings and Achilles.</span></div>
+            <div class="pose"><strong>Pigeon Pose</strong><span>Releases glutes and outer hips.</span></div>
+            <div class="pose"><strong>Supine Hamstring Stretch</strong><span>Eases stiff hamstrings with a strap.</span></div>
+            <div class="pose"><strong>Bridge Pose</strong><span>Activates glutes for a powerful stride.</span></div>
+            <div class="pose"><strong>Legs Up the Wall</strong><span>A restful post-run recovery pose.</span></div>
+          </div>
+
+          <h3>How to fit yoga into each marathon training phase</h3>
+          <div class="phase-list">
+            <div class="phase"><span class="phase-tag">Base</span><p><strong>Base building (weeks 1–6):</strong> 2–3 sessions a week focused on mobility and learning foundational poses while mileage is moderate.</p></div>
+            <div class="phase"><span class="phase-tag">Build</span><p><strong>Build &amp; peak (weeks 7–14):</strong> Shift to 1–2 strength and mobility sessions plus short post-run stretches. Avoid intense yoga before key workouts.</p></div>
+            <div class="phase"><span class="phase-tag">Taper</span><p><strong>Taper (final 2–3 weeks):</strong> Keep it light — gentle flows, breathwork and visualisation to stay loose and calm before race day.</p></div>
+            <div class="phase"><span class="phase-tag">Recover</span><p><strong>Post-marathon (1–2 weeks after):</strong> Restorative yoga and easy movement while your body recovers from 26.2 miles.</p></div>
+          </div>
+
+          <h3>Yoga before or after a run?</h3>
+          <p>Before a run, keep it short and dynamic — a few minutes of movement such as leg swings, gentle lunges and cat-cow to warm up. Save longer holds and deep stretches for after your run or for rest days, when your muscles are warm and you're not about to ask them for speed.</p>
+
+          <div class="callout-inline">
+            <p><strong>Runner's tip:</strong> Consistency beats intensity. Two 20-minute sessions a week, repeated across a full marathon training block, often make a bigger difference than one long class.</p>
+          </div>
+
+          <p class="guide-note">This guide is for general information only and is not medical or coaching advice. See our <a href="disclaimer.html">Disclaimer</a>.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== How it works ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">How It Works</span>
+          <h2>From sign-up to start line in three steps</h2>
+        </div>
+        <div class="grid-3 steps">
+          <div class="card step reveal">
+            <h3>Book a free class</h3>
+            <p>Tell us your goal race, distance and current weekly mileage — no commitment required.</p>
+          </div>
+          <div class="card step reveal">
+            <h3>Get your runner's plan</h3>
+            <p>Your instructor builds a yoga schedule that fits around your marathon training plan and race date.</p>
+          </div>
+          <div class="card step reveal">
+            <h3>Train, recover, race</h3>
+            <p>Join live or on-demand sessions and feel the difference in your mobility, recovery and race-day confidence.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Testimonials ===== -->
+    <!-- NOTE: Sample testimonials for layout only. Replace with genuine reviews from real runners before going live. -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Runner Stories</span>
+          <h2>What our runners say</h2>
+        </div>
+        <div class="grid-3">
+          <div class="card quote reveal">
+            <div class="stars">★★★★★</div>
+            <p>"Adding two yoga sessions a week to my half marathon training made my hips feel so much looser on long runs."</p>
+            <div class="who"><div class="avatar" style="background:#5f7d5c">A</div><div><strong>Runner Name</strong><span>Half Marathon</span></div></div>
+          </div>
+          <div class="card quote reveal">
+            <div class="stars">★★★★★</div>
+            <p>"The recovery classes after my Sunday long runs became non-negotiable. My legs bounced back faster every week."</p>
+            <div class="who"><div class="avatar" style="background:#d9a26a">B</div><div><strong>Runner Name</strong><span>First Full Marathon</span></div></div>
+          </div>
+          <div class="card quote reveal">
+            <div class="stars">★★★★★</div>
+            <p>"The taper week breathwork helped me stay calm at the start line. I felt focused right through the final miles."</p>
+            <div class="who"><div class="avatar" style="background:#84739f">C</div><div><strong>Runner Name</strong><span>Marathon Runner</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>Yoga &amp; marathon training questions</h2>
+        </div>
+        <div class="faq reveal">
+          <details>
+            <summary>How often should marathon runners do yoga?</summary>
+            <p>Most runners do well with 2–3 short sessions a week during base training and 1–2 during peak mileage, plus a few minutes of post-run stretching after most runs.</p>
+          </details>
+          <details>
+            <summary>Will yoga make me a faster runner?</summary>
+            <p>Yoga doesn't replace running workouts, but improved mobility, core strength and breathing control can support better running form and more consistent training — which is what leads to faster race times.</p>
+          </details>
+          <details>
+            <summary>Can yoga help prevent running injuries?</summary>
+            <p>Yoga can help address tightness, weakness and imbalances that are commonly linked to running injuries. It is not a guarantee against injury — always follow medical advice and see our <a href="disclaimer.html">Disclaimer</a>.</p>
+          </details>
+          <details>
+            <summary>Should I do yoga on rest days or after runs?</summary>
+            <p>Both work. Use short stretches after runs and longer mobility or restorative sessions on rest or easy days. Avoid deep, intense sessions right before speed work or your long run.</p>
+          </details>
+          <details>
+            <summary>I've never done yoga. Is this suitable for me?</summary>
+            <p>Yes. Runner's Yoga Foundations is designed for runners with no yoga experience, and every pose has modifications for tight muscles.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact / CTA ===== -->
+    <section class="section" id="contact" style="padding-top:0">
+      <div class="container">
+        <div class="cta reveal">
+          <div>
+            <span class="eyebrow" style="color:#f3d9bc">Get Race Ready</span>
+            <h2>Book your free runner's yoga class</h2>
+            <p>Tell us about your next race and our team will reach out to schedule your first session and match you with the right program.</p>
+          </div>
+          <form class="form" id="contact-form" novalidate>
+            <input type="text" name="name" placeholder="Full name" required aria-label="Full name" />
+            <input type="email" name="email" placeholder="Email address" required aria-label="Email address" />
+            <select name="distance" aria-label="Goal race distance" required>
+              <option value="">Goal race distance</option>
+              <option>5K / 10K</option>
+              <option>Half Marathon</option>
+              <option>Full Marathon</option>
+              <option>Ultra Marathon</option>
+            </select>
+            <select name="program" aria-label="Program of interest" required>
+              <option value="">Program of interest</option>
+              <option>Runner's Yoga Foundations</option>
+              <option>Mobility &amp; Strength for Runners</option>
+              <option>Long Run Recovery Yoga</option>
+              <option>Taper Week &amp; Race-Day Prep</option>
+            </select>
+            <label class="consent">
+              <input type="checkbox" required />
+              <span>I agree to the <a href="privacy-policy.html">Privacy Policy</a> and have read the <a href="disclaimer.html">Disclaimer</a>.</span>
+            </label>
+            <button type="submit" class="btn">Book Free Class</button>
+            <p class="form-msg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">YogaFlow</a>
+        <p>Yoga training for marathon runners — better mobility, faster recovery and a stronger finish. Yoga is not a substitute for medical advice; please consult a healthcare professional before beginning any training program.</p>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span class="year"></span> YogaFlow. All rights reserved.</span>
+        <span><a href="privacy-policy.html">Privacy Policy</a> · <a href="disclaimer.html">Disclaimer</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
